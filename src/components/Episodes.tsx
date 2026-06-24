@@ -30,10 +30,10 @@ export default function Episodes({ highlightEpisode, onHighlightComplete }: Epis
     }
   };
 
-  // 7 episodes tracking
-  const trackerEpisodes = EPISODES.slice(0, 7);
-  const completedCount = completedList.filter(n => n <= 7).length;
-  const progressPercent = Math.round((completedCount / 7) * 100);
+  // 6 episodes tracking
+  const trackerEpisodes = EPISODES.slice(0, 6);
+  const completedCount = completedList.filter(n => n <= 6).length;
+  const progressPercent = Math.round((completedCount / 6) * 100);
 
   return (
     <section id="episodes" className="scroll-mt-24 py-16 md:py-24">

@@ -2,6 +2,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useState, useEffect, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import confetti from "canvas-confetti";
+import { markEpisodeCompleted } from "../../utils/progress";
 
 // --- Visual Backgrounds ---
 
@@ -204,6 +205,7 @@ export default function HappyBirthday() {
         setTimeout(advance, 12000),
       ];
     } else if (scene === 13) {
+      markEpisodeCompleted(6);
       timers = [
         setTimeout(() => setStep(1), 2000),
         setTimeout(() => setStep(2), 8000),

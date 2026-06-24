@@ -30,8 +30,8 @@ export function getUnlockedEpisodes(): number[] {
   const completed = getCompletedEpisodes();
   // Episode 1 is always unlocked
   const unlocked = [1];
-  // Completing episode i unlocks episode i + 1, up to Episode 7
-  for (let i = 1; i <= 7; i++) {
+  // Completing episode i unlocks episode i + 1, up to Episode 6
+  for (let i = 1; i <= 6; i++) {
     if (completed.includes(i)) {
       unlocked.push(i + 1);
     }
@@ -53,8 +53,8 @@ export function getLastUnlockedEpisode(): number {
     return nextUnwatched;
   }
   
-  // If all unlocked episodes are completed, return the highest unlocked one (or 7 as finale)
-  return Math.min(Math.max(...unlocked), 7);
+  // If all unlocked episodes are completed, return the highest unlocked one (or 6 as finale)
+  return Math.min(Math.max(...unlocked), 6);
 }
 
 export function resetProgress(): void {
